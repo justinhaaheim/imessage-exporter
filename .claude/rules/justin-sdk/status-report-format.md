@@ -22,11 +22,15 @@ Rewritten 2026-10-11 for status report v4. Why it has this shape, in Justin's wo
 
 No JSON, no form, no progress percent. Do not repeat what Part 1 already shows: the requests, the questions, the repo facts.
 
-**One exception: a turn that ends in a handoff.** When a handoff prints its short summary, headed `🤝 **Handed off**` or `🤝 **Handed off, no new tab**`, or `⛔ **Handoff refused: no new session started**` or `⏳ **Handoff deferred: no new session started**` when no new session started, that summary is your final message in place of both parts. The handoff rule, where this repo has one, says what goes with it. Justin, 2026-11-09: "a much more abbreviated status report", with the full report one command away.
+**One exception: a turn that ends in a handoff.** When a handoff prints its short summary, headed `🤝 **Handed off**`, `🤝 **Handed off, no new tab**` or `🤝 **Handed off by compaction**`, or `⛔ **Handoff refused: no new session started**` or `⏳ **Handoff deferred: no new session started**` when no new session started, that summary is your final message in place of both parts. The handoff rule, where this repo has one, says what goes with it. Justin, 2026-11-09: "a much more abbreviated status report", with the full report one command away.
 
 **Decide the branch once, at the start of a work turn.** Run `bun run justin-sdk thread status`. Where that says `Script not found`, the repo is not enrolled in justin-sdk: run `justin-sdk-latest thread status`. If its first line is `SESSION BEADS: ENABLED`, follow the checklist below. If it prints anything else (`SESSION BEADS: DISABLED`, a help screen, an unknown-command or not-found error), this repo is legacy: skip the checklist, put your asks in the report, and use the Legacy section at the end of this file. If it fails in any other way (for example, it finds no session bead for this session), use the Legacy section too, and quote its error in your report.
 
+**Where `thread status` prints `REPORT BY MOD: ON` as its second line, the status-report mod sends the report after your turn ends.** Follow the steps `thread status` prints, in place of Send the report and of every other instruction in this file to paste the block or send the report file. Your final message is Part 2 only, with the same headings, and the `Prime directive check:` paragraph first when the prime directive requires it. Paste no block, run no `thread status` with `--message` or `--report-file`, and do not send the report file with SendUserFile. A `/status-report` command line from the status-report plugin in the conversation is the mod showing Justin the report; it needs no reply.
+
 ## Send the report
+
+Where `thread status` printed `REPORT BY MOD: ON`, skip this section: the status-report mod sends the report (see the paragraph above this section).
 
 Justin gets the full report as a file at the end of every work turn, as he does from mayor sessions. In his words (2026-11-30), about that protocol: "I want my other sessions to do that." Do this on the `SESSION BEADS: ENABLED` branch, after checklist step 4. It does not apply to a turn where you only answered a question, to a turn that ends in a handoff, or to a legacy repo.
 
